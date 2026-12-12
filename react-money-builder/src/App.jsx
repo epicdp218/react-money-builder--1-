@@ -15,6 +15,7 @@ const DEFAULTS = {
   duration: 10,
 }
 
+
 export default function App() {
   // State is lifted up to App so the form AND the results can both use it.
   const [values, setValues] = useState(DEFAULTS)
@@ -24,7 +25,7 @@ export default function App() {
     // Keep the raw string so the user can clear the field while typing.
     setValues((prev) => ({ ...prev, [name]: value }))
   }
-  
+
 
   const errors = validateInputs(values)
   const isValid = Object.keys(errors).length === 0
