@@ -16,6 +16,7 @@ function niceStep(value) {
   return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * pow
 }
 
+
 export default function LineChart({ rows, initialInvestment }) {
   // Which year the mouse/finger is over (null = none). Only this component needs it.
   const [hoverIndex, setHoverIndex] = useState(null)
