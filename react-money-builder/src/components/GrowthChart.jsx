@@ -26,6 +26,7 @@ export default function GrowthChart({ rows }) {
           )
         })}
       </div>
+      
 
       <div className="mt-3 flex gap-4 text-xs text-slate-500">
         <span className="flex items-center gap-1">
