@@ -29,9 +29,10 @@ export function validateInputs({ initialInvestment, annualInvestment, expectedRe
   }
 
 
-  
+
   return errors
 }
+
 
 /**
  * Compound-interest projection, one row per year.
