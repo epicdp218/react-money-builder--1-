@@ -27,6 +27,7 @@ export function validateInputs({ initialInvestment, annualInvestment, expectedRe
   if (duration === '' || !Number.isInteger(Number(duration)) || Number(duration) < 1 || Number(duration) > 60) {
     errors.duration = 'Enter a whole number of years (1–60).'
   }
+  
 
   return errors
 }
