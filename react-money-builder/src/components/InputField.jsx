@@ -26,3 +26,4 @@ export default function InputField({ label, name, value, error, onChange, ...inp
     </div>
   )
 }
+
