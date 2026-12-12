@@ -4,4 +4,5 @@ export default function EmptyState() {
       <p className="font-semibold">Fix the highlighted fields to see your projection.</p>
     </div>
   )
+  
 }
