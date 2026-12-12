@@ -26,6 +26,7 @@ export default function ResultsTable({ rows }) {
                 <td className="px-4 py-2">{formatCurrency(row.investedCapital)}</td>
               </tr>
             ))}
+            
           </tbody>
         </table>
       </div>
